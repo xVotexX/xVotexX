@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://imgur.com/a/GRCrpnj"><img src="https://i.imgur.com/hPd0U0P.gif" alt="Elster dance GIF" width="150"></a>
+  <a href="https://imgur.com/a/GRCrpnj"><img src="https://i.imgur.com/hPd0U0P.gif" alt="Elster dance GIF" width="152"></a>
 </div>
 
 <p align="center">
